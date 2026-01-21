@@ -1,4 +1,4 @@
-#pragma once
+		#pragma once
 #include <SFML/Graphics.hpp>
 #include "Global/ServiceLocator.h"
 
@@ -9,6 +9,7 @@ namespace Main
 		BOOT,
 		SPLASH_SCREEN,
 		MAIN_MENU,
+		GAMEPLAY,
 	};
 
 	class GameService
